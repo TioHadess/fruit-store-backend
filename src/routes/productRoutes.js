@@ -1,10 +1,10 @@
 import { Router } from "express";
-import { getProducts, creataProduct } from "../controllers/productController.js"
+import { getProducts, creatProduct } from "../controllers/productController.js"
 
 const router = Router();
 
 router.get("/", getProducts);
 
-router.post("/", creataProduct);
+router.post("/", creatProduct);
 
 export default router;

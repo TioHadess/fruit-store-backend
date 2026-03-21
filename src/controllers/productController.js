@@ -5,7 +5,7 @@ export function getProducts(req, res) {
     return res.json(products);
 }
 
-export function creataProduct(req, res) {
+export function creatProduct(req, res) {
     const {nome, preco, unidade} = req.body;
 
     if (!nome || !preco || !unidade) {
